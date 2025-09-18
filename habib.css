@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(135deg, #71b7e6, #9b59b6); */
+    background-image: url(./nature.jpeg) ;
+    /* background-repeat: 
+    background-size: ; ; */
+    animation: mymoves 5s ease infinite;
+    
+}
+
+@keyframes mymoves {
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+}
+
+.container {
+    width: 400px;
+    padding: 30px;
+    background: rgb(255, 255, 255, 0.1);
+    border-radius: 60px 70px 40px 140px;
+    box-shadow:-4px -4px  4px 0.2px rgb(25, 26, 25) , 3px 3px 7px 5px black;
+}
+
+.container h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    color: white;
+    font-weight: 800;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    color: white;
+    gap: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+
+.container a{
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+
+}
+
+.form input {
+    width: 330px;
+    height: 6vh;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background: rgb(255, 255, 255, 0.1);
+    box-shadow:-4px -4px  4px 0.2px rgb(25, 26, 25) , 3px 3px 4px 1px black;    
+}
+
+.btn{
+    width: 100px;
+    height: 6vh;
+    margin-top: 20px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background: rgb(255, 255, 255, 0.1);
+    box-shadow:-4px -4px  4px 0.2px rgb(25, 26, 25) , 3px 3px 4px 1px black;  
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+}
+
+.container button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-left: auto;
+    margin-right: auto; */
+}
+
+.form input::placeholder{
+    color: white;
+    /* font-weight: 600; */
+    /* font-size: 18px; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
